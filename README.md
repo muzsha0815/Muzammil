@@ -1,36 +1,91 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Muzammil Shaikh - Modern Responsive Portfolio
 
-## Getting Started
+A premium, responsive, professional personal portfolio website for Muzammil Shaikh built using **Next.js 16**, **React 19**, **TypeScript**, **Tailwind CSS v4**, and **Framer Motion**.
 
-First, run the development server:
+## 🌟 Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+*   **Premium Visual Aesthetics**: Ambient animated background glows, soft typography, smooth micro-interactions, and glassmorphism styling.
+*   **Dual Light/Dark Theme**: Fluid theme toggling between slate and light-slate variants, with custom icon rotation animations and flash-free loading.
+*   **Dynamic Typing Carousel**: Showcases professional tags ("Web Designer", "Software Developer", "Python Developer", "Fitness Trainer") dynamically on the landing page.
+*   **Interactive Skills Matrix**: Grouped filters displaying categorized skillsets alongside animated level indicators.
+*   **Employment & Education Timelines**: Clean responsive vertical timelines tracing event coordination, fitness coaching, and academic history.
+*   **Project Gallery**: Modern visual project cards (FitFlow, NovaDesign, EventSync) showing features, challenges, and source repositories. Includes instant search and tags.
+*   **Validated Contact Form**: Full form field validation for name, email (regex), and messages, accompanied by success response banners.
+*   **SEO Optimized**: Built-in JSON-LD schema (structured resume graphs), meta tags, robots policies, and sitemap XML configurations.
+
+---
+
+## 🛠️ Local Development Setup
+
+To run the portfolio website locally, follow these steps:
+
+### 1. Prerequisite: Node.js
+Ensure you have Node.js (v20+ or LTS) installed. If you are using the local portable version installed in the parent folder, run the path command below first in your PowerShell terminal:
+```powershell
+$env:PATH = "C:\Users\ms733\.gemini\antigravity-ide\scratch\node;" + $env:PATH
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Install Project Dependencies
+Run this command from inside the `portfolio-site` directory:
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 3. Launch Development Server
+```bash
+npm run dev
+```
+Open [http://localhost:3000](http://localhost:3000) in your web browser.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 4. Build Production Bundle
+```bash
+npm run build
+```
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 🚀 Deployment to Vercel
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The easiest way to deploy this Next.js project is via Vercel:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Method A: Deploy using Vercel Git Integration (Recommended)
+1.  Push your code to a GitHub, GitLab, or Bitbucket repository.
+2.  Go to [Vercel](https://vercel.com/new).
+3.  Import the repository and click **Deploy**. Vercel will auto-detect Next.js and build the site.
 
-## Deploy on Vercel
+### Method B: Deploy using Vercel CLI
+If you have Vercel CLI installed, execute:
+```bash
+npx vercel
+```
+Follow the interactive prompts to deploy.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📂 Project Structure
+
+```
+portfolio-site/
+├── src/
+│   ├── app/
+│   │   ├── globals.css      # Core theme colors, dark mode tokens & glassmorphism
+│   │   ├── layout.tsx       # Inter font loading, global metadata & hydration fix
+│   │   ├── page.tsx         # Main portfolio single-page layouts & JSON-LD
+│   │   ├── robots.ts        # Search crawler directives
+│   │   └── sitemap.ts       # Dynamic sitemap index
+│   ├── components/
+│   │   ├── Navbar.tsx       # Sticky sticky menu with active tracker & scroll progress
+│   │   ├── ThemeToggle.tsx  # Dynamic dark/light rotation toggle
+│   │   ├── Hero.tsx         # Pitch layout, typing animation & float badges
+│   │   ├── About.tsx        # Career narrative, objective & core values
+│   │   ├── Skills.tsx       # Skill matrix with interactive tab selection
+│   │   ├── Stats.tsx        # In-view count-up analytics metrics
+│   │   ├── Experience.tsx   # Professional employment vertical timeline
+│   │   ├── Projects.tsx     # Tech filtered visual project cards
+│   │   ├── Education.tsx    # Academic milestones
+│   │   ├── Testimonials.tsx # Slide layout for clients & coordinators
+│   │   ├── Contact.tsx      # Location icons, map grid placeholder & form
+│   │   └── Footer.tsx       # Copyrights, socials & back-to-top buttons
+│   └── lib/
+│       └── utils.ts         # Tailwind merger helpers (clsx + tailwind-merge)
+```
